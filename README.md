@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-BADJ970526HMCRGS00
+BADJ970526HMCRGS00
